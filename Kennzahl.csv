@@ -1,0 +1,26 @@
+﻿Kennzahl,Description,Applicable Income,Notes
+856,Income subject to standard tax rate,Capital income not eligible for special tax rate,Report income taxed at standard rates; not eligible for 27.5% special rate.
+857,Income subject to special tax rate,Capital income eligible for special tax rate,"Report income taxed at special rates (e.g., 27.5%)."
+929,Foreign capital income,"Foreign dividends, interest, etc.",Report foreign capital income not covered elsewhere.
+940,Foreign withholding tax on income in KZ 929,Withholding tax paid abroad,Enter foreign tax withheld on income reported in KZ 929.
+860,Income from private capital assets,Private capital income,Report income from private capital assets.
+861,Income from business capital assets,Business capital income,Report income from business capital assets.
+858,Income from private capital assets (alternative),Private capital income,Alternative field for private capital income.
+859,Income from business capital assets (alternative),Business capital income,Alternative field for business capital income.
+934,Income from private capital assets (additional),Private capital income,Additional field for private capital income.
+935,Income from business capital assets (additional),Business capital income,Additional field for business capital income.
+862,Dividends from Austrian sources,Dividends from Austrian companies,Typically subject to a 27.5% capital gains tax (KESt). Report here if opting for assessment or if no KESt was withheld.
+863,Dividends from foreign sources,"Dividends from foreign companies, Interest payout from Foregin Bonds",Subject to a 27.5% tax. Report here if no KESt was withheld or if opting for assessment.
+981,Capital gains from Austrian securities,Gains from sale of Austrian securities,Report capital gains from Austrian securities.
+864,Capital gains from foreign securities,Gains from sale of foreign securities,Report capital gains from foreign securities.
+891,Losses from Austrian securities,Losses from sale of Austrian securities,Report capital losses from Austrian securities.
+994,Capital gains from derivatives (Austrian),Gains from Austrian derivatives,Report gains from Austrian derivatives.
+865,Capital gains from foreign derivatives,Gains from foreign derivatives,Report gains from foreign derivatives.
+892,Losses from Austrian derivatives,Losses from Austrian derivatives,Report losses from Austrian derivatives.
+982,Capital gains from Austrian investment funds,Gains from Austrian investment funds,Report gains from Austrian investment funds.
+893,Capital gains from foreign investment funds,Gains from foreign investment funds,Report gains from foreign investment funds.
+895,Losses from Austrian investment funds,Losses from Austrian investment funds,Report losses from Austrian investment funds.
+995,Capital gains from foreign investment funds,Gains from foreign investment funds,Report gains from foreign investment funds.
+894,Capital gains from Austrian real estate funds,Gains from Austrian real estate funds,Report gains from Austrian real estate funds.
+896,Losses from Austrian real estate funds,Losses from Austrian real estate funds,Report losses from Austrian real estate funds.
+897,Actual distributions from Austrian investment funds,Distributions from Austrian mutual funds,Report here if opting for assessment or if no KESt was withheld.
